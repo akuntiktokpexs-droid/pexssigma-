@@ -1,0 +1,80 @@
+<!-- Improved PEXS STORE with selectable purchase options --><!DOCTYPE html><html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>PEXS STORE</title><style>
+    body { font-family: Arial, sans-serif; background:#f4f4f4; margin:0; padding:20px; }
+    .container { max-width: 700px; margin:auto; }
+    .card { background:white; padding:20px; border-radius:12px; margin-bottom:20px; box-shadow:0 3px 10px rgba(0,0,0,0.15); }
+    h1,h2 { text-align:center; }
+    button { width:100%; padding:12px; border:none; background:#1d4ed8; color:white; font-weight:bold; border-radius:10px; margin-top:10px; font-size:16px; }
+    select { width:100%; padding:10px; margin-top:10px; border-radius:10px; }
+</style><script>
+function pesan(teks) {
+    navigator.clipboard.writeText(teks);
+    window.location.href = "https://wa.me/6283168227607?text=" + encodeURIComponent(teks);
+}
+
+function pesanDenganPilihan(idSelect, label) {
+    let val = document.getElementById(idSelect).value;
+    if(val === "none") return alert("Pilih nominal terlebih dahulu!");
+    pesan(`Pexs saya mau order ${label} ${val}`);
+}
+</script></head>
+<body><div class="container"><h1>⭐ PEXS STORE — LIST PRODUK ⭐</h1>
+<p style="text-align:center;opacity:0.7;">Pembayaran DANA: <b>083833414446</b></p><!-- SPIN SELECTABLE --><div class="card">
+    <h2>🎡 SPIN BERHADIAH BY PEXS 🎡</h2><select id="spinSelect">
+    <option value="none">Pilih Paket Spin</option>
+    <option value="1K = 2x SPIN">1K = 2x SPIN</option>
+    <option value="2K = 4x SPIN">2K = 4x SPIN</option>
+    <option value="3K = 6x SPIN">3K = 6x SPIN</option>
+    <option value="4K = 8x SPIN">4K = 8x SPIN</option>
+    <option value="5K = 10x SPIN">5K = 10x SPIN</option>
+    <option value="6K = 12x SPIN">6K = 12x SPIN</option>
+    <option value="7K = 14x SPIN">7K = 14x SPIN</option>
+    <option value="8K = 16x SPIN">8K = 16x SPIN</option>
+    <option value="9K = 18x SPIN">9K = 18x SPIN</option>
+    <option value="10K = 20x SPIN">10K = 20x SPIN</option>
+</select>
+
+<button onclick="pesanDenganPilihan('spinSelect','Spin')">Pesan Spin</button>
+
+</div><!-- UNC CHECK SELECTABLE --><div class="card">
+    <h2>📜 LIST UNCHEK BY PEXS 📜</h2><select id="unchekSelect">
+    <option value="none">Pilih Paket Unchek</option>
+    <option value="20 Unchek = 1K">20 Unchek = 1K</option>
+    <option value="40 Unchek = 2K">40 Unchek = 2K</option>
+    <option value="60 Unchek = 3K">60 Unchek = 3K</option>
+    <option value="80 Unchek = 4K">80 Unchek = 4K</option>
+    <option value="100 Unchek = 5K">100 Unchek = 5K</option>
+    <option value="120 Unchek = 6K">120 Unchek = 6K</option>
+    <option value="140 Unchek = 7K">140 Unchek = 7K</option>
+    <option value="160 Unchek = 8K">160 Unchek = 8K</option>
+    <option value="180 Unchek = 9K">180 Unchek = 9K</option>
+    <option value="200 Unchek = 10K">200 Unchek = 10K</option>
+</select>
+
+<button onclick="pesanDenganPilihan('unchekSelect','Unchek')">Pesan Unchek</button>
+
+</div><!-- Added full list content below --><div class="card">
+<h2>🔥 PRODUK LAINNYA 🔥</h2><!-- Dropdown Produk Lainnya --><select id="produkLainnya" style="width:100%;padding:12px;border-radius:10px;border:1px solid #ccc;font-size:16px;">
+<option value="">Pilih Produk</option>
+<option>APK QR No KTP — 1K</option>
+<option>35 APK JB TAKE ALL — 1K</option>
+<option>APK BIOSKOP — 1K</option>
+<option>WEB SUNTIK — 2K Full Tutor</option>
+<option>WEB BUY NOKOS — 2K Full Tutor</option>
+<option>OPEN MURSUN — 1K Full Tutor</option>
+<option>OPEN MURNOK — 1K Full Tutor</option>
+<option>FF BETA — 2K Full Tutor, tembus ORI</option>
+<option>FF KIPAS — 2K Full Tutor</option>
+<option>FITUR ROG — 1K Full Tutor</option>
+</select><button onclick="pesan('mbut jmbud saya mau order: ' + document.getElementById('produkLainnya').value)">pesan sekarang</button>
+</div><div class="card">
+<h2>💥 PT JASTEB OPEN — 3K</h2>
+<p>🔥 Keuntungan? BANYAK!</p>
+<button onclick="pesan('Pexs saya mau open PT Jasteb 3K')">Pesan Sekarang</button>
+</div></div>
+</body>
+</html>
+
